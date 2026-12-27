@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="liquid_bg_base">#FF07090F</color>
+    <color name="liquid_text_primary">#FFFFFFFF</color>
+    <color name="liquid_text_secondary">#B8FFFFFF</color>
+    <color name="liquid_text_muted">#7AFFFFFF</color>
+    <color name="liquid_accent_default">#FF64B5FF</color>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LiquidTV</string>
+    <string name="home_watch_label">LiquidTV Home Watch</string>
+    <string name="home_watch_description">Returns to LiquidTV when Amazon\'s Fire TV home screen appears. Only reads the foreground package name — collects no content or keystrokes.</string>
+</resources>
